@@ -1,0 +1,6 @@
+{
+  "name": "Saddam Property Dealer",
+  "description": "Premium real estate agency in Peshawar offering property sale, purchase, rental services, plots, houses, commercial properties, and investment consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
